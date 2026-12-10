@@ -76,3 +76,17 @@
 2026-11-16 20:00:45,592 - INFO - Modelable dataset: 56536 rows, 23 features (h=2 slots, embargo=1).
 2026-11-16 20:07:31,423 - INFO - Modelable dataset: 70784 rows, 23 features (h=2 slots, embargo=1).
 2026-11-16 20:09:16,441 - INFO - Modelable dataset: 56536 rows, 23 features (h=2 slots, embargo=1).
+2026-11-18 10:26:06,111 - INFO - Modelable dataset: 56536 rows, 23 features (h=2 slots, embargo=1).
+2026-11-18 10:26:08,396 - INFO - Modelable dataset: 70784 rows, 23 features (h=2 slots, embargo=1).
+2026-11-18 10:26:15,841 - INFO - Modelable dataset: 56534 rows, 23 features (h=4 slots, embargo=3).
+2026-11-18 10:26:16,071 - INFO - Study 'LightGBMTweedieWrapper_h4_study': 0 completed trials, 100 remaining.
+2026-11-18 11:54:32,352 - WARNING - [LightGBMTweedieWrapper] Best Tweedie deviance: 1.8219 | Params: {'window': 26000, 'num_leaves': 195, 'learning_rate': 0.0011184132017428568, 'min_data_in_leaf': 118, 'feature_fraction': 0.4, 'bagging_fraction': 0.45, 'bagging_freq': 6, 'lambda_l1': 3.7610069659355765e-05, 'lambda_l2': 0.00024545771623278644, 'min_sum_hessian_in_leaf': 1.8432182994708688}
+2026-11-18 11:55:08,186 - INFO - Saved best-trial predictions to C:\Users\MSI TRUE GAMING\Desktop\semestre 2026-2\sobusa-frequency-optimization\results\lgbm_cl72\exec_2\LightGBMTweedieWrapper_predictions.csv
+2026-11-18 11:55:08,431 - INFO - Modelable dataset: 56534 rows, 23 features (h=4 slots, embargo=3).
+2026-11-18 11:55:16,326 - INFO - Modelable dataset: 70782 rows, 23 features (h=4 slots, embargo=3).
+2026-11-18 11:55:47,904 - INFO - Modelable dataset: 56530 rows, 23 features (h=8 slots, embargo=7).
+2026-11-18 11:55:48,122 - INFO - Study 'LightGBMTweedieWrapper_h8_study': 0 completed trials, 100 remaining.
+2026-11-18 12:12:31,963 - WARNING - [LightGBMTweedieWrapper] Best Tweedie deviance: 0.2456 | Params: {'window': 22000, 'num_leaves': 206, 'learning_rate': 0.013990551653528895, 'min_data_in_leaf': 93, 'feature_fraction': 0.4, 'bagging_fraction': 0.8500000000000001, 'bagging_freq': 2, 'lambda_l1': 4.668103450712864e-06, 'lambda_l2': 0.0012545085291443357, 'min_sum_hessian_in_leaf': 0.002028280636159267}
+2026-11-18 12:12:43,172 - INFO - Saved best-trial predictions to C:\Users\MSI TRUE GAMING\Desktop\semestre 2026-2\sobusa-frequency-optimization\results\lgbm_cl72\exec_3\LightGBMTweedieWrapper_predictions.csv
+2026-11-18 12:12:43,323 - INFO - Modelable dataset: 56530 rows, 23 features (h=8 slots, embargo=7).
+2026-11-18 12:12:45,387 - INFO - Modelable dataset: 70778 rows, 23 features (h=8 slots, embargo=7).
